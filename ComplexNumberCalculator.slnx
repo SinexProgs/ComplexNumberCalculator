@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ComplexNumberCalculator.Tests/ComplexNumberCalculator.Tests.csproj" />
+  <Project Path="ComplexNumberCalculator/ComplexNumberCalculator.csproj" />
+</Solution>
